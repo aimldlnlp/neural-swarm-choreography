@@ -6,7 +6,8 @@ A formation planner assigns target positions. The controller maps each agent's o
 
 ## Demonstration
 
-https://github.com/user-attachments/assets/c0373ed3-d800-4c86-8c52-2b31546af1ce
+https://github.com/user-attachments/assets/e7667712-2e99-4f20-b0ae-39bce60773b8
+
 The demonstration follows recorded simulation rollouts through formation tracking, disturbance response, and a failed 128-agent trial.
 
 ## Method
