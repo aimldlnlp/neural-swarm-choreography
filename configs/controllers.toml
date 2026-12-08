@@ -1,0 +1,6 @@
+target_gain_per_s = 1.0
+separation_gain_m_per_s = 1.0
+safe_distance_m = 0.45
+alignment_gain = 0.10
+cohesion_gain_per_s = 0.0
+epsilon_m = 0.000001

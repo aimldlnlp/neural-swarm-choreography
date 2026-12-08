@@ -1,0 +1,9 @@
+schema_version = 1
+seeds = [101, 102, 103]
+max_epochs = 100
+patience = 12
+min_delta = 0.0000001
+batch_size = 256
+learning_rate = 0.001
+weight_decay = 0.0001
+cpu_threads = 1

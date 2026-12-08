@@ -1,0 +1,17 @@
+schema_version = 1
+agent_count = 16
+arena_size_m = 10.0
+agent_radius_m = 0.10
+agent_mass_kg = 1.0
+joint_damping_ns_per_m = 0.5
+max_speed_m_per_s = 1.5
+max_force_n = 5.0
+servo_gain_ns_per_m = 4.0
+physics_timestep_s = 0.005
+control_timestep_s = 0.02
+sensing_radius_m = 1.5
+neighbor_count = 4
+agent_height_m = 0.08
+spawn_clearance_m = 0.05
+target_clearance_m = 0.05
+spawn_attempts_per_agent = 5000

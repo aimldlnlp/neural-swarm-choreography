@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "status": "frozen_for_development_data_generation_not_final_evaluation",
+  "world_config": {
+    "schema_version": 1,
+    "agent_count": 16,
+    "arena_size_m": 10.0,
+    "agent_radius_m": 0.1,
+    "agent_mass_kg": 1.0,
+    "joint_damping_ns_per_m": 0.5,
+    "max_speed_m_per_s": 1.5,
+    "max_force_n": 5.0,
+    "servo_gain_ns_per_m": 4.0,
+    "physics_timestep_s": 0.005,
+    "control_timestep_s": 0.02,
+    "sensing_radius_m": 1.5,
+    "neighbor_count": 4,
+    "agent_height_m": 0.08,
+    "spawn_clearance_m": 0.05,
+    "target_clearance_m": 0.05,
+    "spawn_attempts_per_agent": 5000
+  },
+  "teacher_config": {
+    "target_gain_per_s": 1.0,
+    "separation_gain_m_per_s": 1.0,
+    "safe_distance_m": 0.45,
+    "alignment_gain": 0.1,
+    "cohesion_gain_per_s": 0.0,
+    "epsilon_m": 1e-06,
+    "max_speed_m_per_s": 1.5
+  },
+  "dynamic_criteria": {
+    "tracking_start_s": 10.0,
+    "tracking_end_s": 60.0,
+    "tracking_rmse_limit_m": 0.25,
+    "target_distance_m": 0.2,
+    "required_agent_fraction": 0.95,
+    "required_time_fraction": 0.95
+  },
+  "development_validation_seeds": [
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "source_sha256": {
+    "configs/simulation.toml": "afa2890e9cf23b01cd837e2acbd97dd4d7c1ea6266ef545af29d386956edccf9",
+    "configs/controllers.toml": "063b6abf948a2e86bfe10e8a0d5560837409fd8a49d8b24dd4fb45d91593df60",
+    "configs/development_validation.toml": "2ab36bcbe95e161e670efc6ae877c19376a1d2bec4d14975a8413855bd82ff27",
+    "src/hive/config.py": "919bdba4e7ed8cb780513ab4e2934b3f5480963772a7e7cb4d4067caa835dfcd",
+    "src/hive/simulation/world.py": "e4459893fb4bef26a52e6becb064378e38456f946fc132f523ee2833a85c0483",
+    "src/hive/observations.py": "6b02f07734744e65c03a6476aa9df8ec776f21cc4cb90571d7c3a4b06644d1f1",
+    "src/hive/controllers.py": "4bce75b2828297b5cad9a4306da440032b69fcbe8e7a6051f29bb908cf90ca41",
+    "src/hive/formations.py": "dbcbe667b097d81ee292e24f8ed2817d9d00e7d19435bbb6d72ac5c2edfc4ea1",
+    "src/hive/development.py": "4524e72d807f98fbd80e32e4eb941c6ed824a1fe1f05ef6e14c077af8b3e4ea9"
+  },
+  "versions": {
+    "python": "3.12.0",
+    "numpy": "2.5.4",
+    "mujoco": "3.17.0"
+  },
+  "evidence": {
+    "static_transition_run": "runs/expert-development-a61fb3ce9dac4e9999fccb94c40c5f9f",
+    "static_transition_sha256": "4cacbce5f8261a90f59219d8729997ef0684c06abf90f1fb24cc5d65dc73bfcd",
+    "dynamic_run": "runs/choreography-development-d26f9ebaaa3048c285bd5ec436148578",
+    "dynamic_sha256": "7f4508fd74675490ceb2126370f8a5e8cabfa97b375cb9ef069af8be721a0d1d"
+  },
+  "limitations": [
+    "development validation only; not held-out final evaluation",
+    "dynamic target window changed per ADR-014; full episode error remains reported",
+    "source verification does not establish cross-platform determinism"
+  ]
+}
